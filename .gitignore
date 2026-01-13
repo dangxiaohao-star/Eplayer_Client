@@ -1,0 +1,12 @@
+build/
+bin/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+.vscode/
+*.zip
+*.ipch
+release/
